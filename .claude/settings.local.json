@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(flutter create *)",
+      "Bash(cd /Users/parthpandya/Projects && flutter create --org com.sitematrix --platforms=android,ios --project-name site_matrix site_matrix 2>&1 | tail -5)",
+      "Bash(flutter pub *)",
+      "Bash(xcrun simctl *)",
+      "Bash(flutter analyze *)",
+      "Bash(grep -rn \"findAll\\\\|QQueryOperations\" ~/.pub-cache/hosted/pub.dev/isar-3.1.0+1/lib/src/ 2>/dev/null | head -20)",
+      "Bash(grep -rn \"QAfterWhere\\\\|QWhere\\\\b\" ~/.pub-cache/hosted/pub.dev/isar-3.1.0+1/lib/isar.dart 2>/dev/null | head -10)",
+      "Bash(head -30 ~/.pub-cache/hosted/pub.dev/isar-3.1.0+1/lib/isar.dart)",
+      "Bash(open -a Simulator)",
+      "Bash(flutter run *)",
+      "Bash(pkill -f \"flutter run\")",
+      "Bash(echo \"PID=$!\")",
+      "mcp__eba64ed0-ab0b-4cf0-956b-a53133c509eb__list_projects",
+      "mcp__eba64ed0-ab0b-4cf0-956b-a53133c509eb__get_project_url",
+      "mcp__eba64ed0-ab0b-4cf0-956b-a53133c509eb__get_publishable_keys",
+      "mcp__eba64ed0-ab0b-4cf0-956b-a53133c509eb__apply_migration",
+      "mcp__eba64ed0-ab0b-4cf0-956b-a53133c509eb__execute_sql"
+    ]
+  }
+}
